@@ -1,0 +1,4 @@
+interface:
+  display_name: "RCA学生个人介绍信息离线归档"
+  short_description: "忠实保存 RCA 学生主页及全部项目图片"
+  default_prompt: "使用 $archive-rca-profile 忠实归档这个 RCA 学生 Profile 页面，并保存为可离线浏览的本地文件夹。"
